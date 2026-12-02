@@ -30,7 +30,7 @@ object Anton : Developer() {
 ```
 
 - 🏎️ Bringing **Need for Speed Underground 1 & 2**, **Carbon**, **Burnout 3: Takedown** and **FlatOut 2** from the original Xbox to the **Nintendo Switch**
-- 🕹️ Reverse-engineering classics like **RC Cars** and **Gravity Defied** to run natively on handhelds
+- 🕹️ Reverse-engineering classics like **RC Cars** and **Gravity Defied** to run natively on handhelds, and bringing PS1's **Vib-Ribbon** to the Switch
 - 📱 Years of **Android** experience: custom views, libraries and production apps in **Kotlin**
 - 🔌 Building tiny embedded gadgets: a round-display **ESP32 OBD-II gauge** for the car and a self-hosted **ESP32-S3 security camera**
 - 🇺🇦 Translating PSP's XMB into Ukrainian, because every console deserves it
@@ -126,9 +126,19 @@ object Anton : Developer() {
       <img src="https://img.shields.io/badge/Switch-E60012?style=flat-square&logo=nintendoswitch&logoColor=white"/>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🐰 <a href="https://github.com/antoxa2584x/revib-sw">revib-sw</a></h4>
+      <b>Vib-Ribbon</b> (PS1) — native <b>Nintendo Switch</b> port built from the C++ decompilation: sharp 16:9 vector lines, music from the SD card, saves and a Ukrainian translation.<br/><br/>
+      <img src="https://img.shields.io/github/stars/antoxa2584x/revib-sw?style=flat-square&color=facc15&logo=github"/>
+      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Switch-E60012?style=flat-square&logo=nintendoswitch&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
-### 🔌 Hardware & bots
+### 🔌 Hardware, tools & bots
 
 <table>
   <tr>
@@ -170,7 +180,13 @@ object Anton : Developer() {
       <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white"/>
       <img src="https://img.shields.io/badge/Reverse_Engineering-1e1b4b?style=flat-square"/>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h4>📦 <a href="https://github.com/antoxa2584x/ftx">ftx</a></h4>
+      PC-to-PC file transfer over the internet: resumable, BLAKE3-verified, UPnP/reverse connect, continues half-done torrent downloads.<br/><br/>
+      <img src="https://img.shields.io/github/stars/antoxa2584x/ftx?style=flat-square&color=facc15&logo=github"/>
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Win_·_macOS_·_Linux-1e1b4b?style=flat-square"/>
+    </td>
   </tr>
 </table>
 

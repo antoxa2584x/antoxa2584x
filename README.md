@@ -134,7 +134,13 @@ object Anton : Developer() {
       <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
       <img src="https://img.shields.io/badge/Switch-E60012?style=flat-square&logo=nintendoswitch&logoColor=white"/>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h4>🎛️ <a href="https://github.com/antoxa2584x/keytester-rg">keytester-rg</a></h4>
+      Button tester for the <b>Nintendo DS</b> with a glowing phosphor-terminal look: per-key press counters, held-key ghosting check, touch test, event log and panned click sounds.<br/><br/>
+      <img src="https://img.shields.io/github/stars/antoxa2584x/keytester-rg?style=flat-square&color=facc15&logo=github"/>
+      <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white"/>
+      <img src="https://img.shields.io/badge/DS_·_DSi-8B5CF6?style=flat-square&logo=nintendo&logoColor=white"/>
+    </td>
   </tr>
 </table>
 
